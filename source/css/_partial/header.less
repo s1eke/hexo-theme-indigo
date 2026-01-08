@@ -43,7 +43,7 @@
 }
 
 .content-header {
-    min-height: 210px;
+    min-height: @contentHeaderH;
     margin-left: -240px;
     padding: 104px 16px 48px 256px;
     color: @textPrimaryColor;
@@ -68,15 +68,17 @@
 
 .post-header {
 
-    .title, .subtitle {
+    .title,
+    .subtitle {
         display: none;
     }
 }
+
 .tags-header,
 .categories-header {
     position: relative;
     z-index: 6;
-    padding-bottom: 0!important
+    padding-bottom: 0 !important
 }
 
 @media screen and (max-width:1240px) {

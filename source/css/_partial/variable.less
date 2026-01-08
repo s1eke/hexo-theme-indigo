@@ -31,19 +31,20 @@
 @headerH: 56px;
 @navH: 44px;
 @mNavH: 36px;
+@contentHeaderH: 244px; // content-header 和 brand 共享的高度 (230 + 14 补偿位置差)
 @boxShadow: 0 2px 5px 0 rgba(0, 0, 0, .16), 0 2px 10px 0 rgba(0, 0, 0, .12);
 
 .transition(@s, @dur: ease-in-out) {
     -webkit-transition: @s @dur;
-            transition: @s @dur;
+    transition: @s @dur;
 }
 
 .transform(@prop) {
     -webkit-transform: @prop;
-            transform: @prop;
+    transform: @prop;
 }
 
-.boxShadow(@s:.4s) {
+.boxShadow(@s: .4s) {
     box-shadow: @boxShadow;
     .transition(@s);
 
@@ -110,6 +111,7 @@
     }
 
     &:hover {
+
         &:before,
         &:after {
             visibility: visible;
@@ -136,6 +138,7 @@
         .transform(translateX(50%));
     }
 }
+
 .tip-left() {
     .tip();
 
